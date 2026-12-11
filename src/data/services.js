@@ -1,0 +1,176 @@
+export const SALON_INFO = {
+  name: 'D’Hair Studio BL',
+  owner: 'Dragana Marčeta',
+  address: 'Stepe Stepanovića 163',
+  city: 'Banja Luka',
+  country: 'Bosnia and Herzegovina',
+  fullAddress: 'Stepe Stepanovića 163, Banja Luka, Bosnia and Herzegovina',
+  phoneDisplay: '066 455 892',
+  phoneHref: 'tel:+38766455892',
+  whatsappNumber: '38766455892',
+  email: 'draganamarceta1996@gmail.com',
+  instagramUrl: 'https://www.instagram.com/dhairstudiobl',
+  instagramHandle: '@dhairstudiobl',
+  logoUrl:
+    'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgjjkTV549-Z2OmpCk0f-gjcwBSOPr_3oXBL9-UjtSzg&s',
+  mapsDirectionsUrl:
+    'https://www.google.com/maps/dir/?api=1&destination=Stepe+Stepanovica+163,+Banja+Luka,+Bosnia+and+Herzegovina',
+};
+
+export const SERVICES = [
+  {
+    id: 'balayage-i-babylights',
+    number: '01',
+    name: 'Balayage i babylights',
+    description:
+      'Ručno oslikani pramenovi i nježni prelivi koji pružaju prirodnu dubinu, mekoću i osunčan sjaj bez oštrih linija izrasta.',
+    priceNote: 'Za cijenu i detalje pozovite salon.',
+    image: '/src/assets/images/service_balayage_color_1797003345595.jpg',
+    imageAlt: 'Luksuzni balayage i babylights pramenovi u toplim tonovima',
+    imagePosition: 'object-center',
+  },
+  {
+    id: 'pramenovi-i-posvjetljivanje',
+    number: '02',
+    name: 'Pramenovi i posvjetljivanje',
+    description:
+      'Precizne tehnike pramenova u bisernim, šampanjac i toplim nijansama prilagođene vašem tenu i strukturi kose.',
+    priceNote: 'Za cijenu i detalje pozovite salon.',
+    image: '/src/assets/images/service_highlights_blonde_1797004095153.jpg',
+    imageAlt: 'Biserni i šampanjac pramenovi sa valovima u salonu D’Hair Studio BL',
+    imagePosition: 'object-top',
+  },
+  {
+    id: 'keratinski-tretman',
+    number: '03',
+    name: 'Keratinski tretman',
+    description:
+      'Luksuzno keratinsko zaglađivanje i obnova dlake za svilenkastu teksturu, disciplinu neposlušne kose i ogledalski sjaj.',
+    priceNote: 'Za cijenu i detalje pozovite salon.',
+    image: '/src/assets/images/service_keratin_glass_hair_1797004093532.jpg',
+    imageAlt: 'Savršeno glatka i sjajna kosa nakon keratinskog tretmana',
+    imagePosition: 'object-top',
+  },
+  {
+    id: 'botoks-i-regeneracija',
+    number: '04',
+    name: 'Botoks i dubinska regeneracija',
+    description:
+      'Intenzivni tretmani hidratacije i rekonstrukcije vlasi koji vraćaju snagu, elastičnost i mekoću hemijski tretiranoj kosi.',
+    priceNote: 'Za cijenu i detalje pozovite salon.',
+    image: '/src/assets/images/service_care_ritual_1797003346118.jpg',
+    imageAlt: 'Ritual dubinske regeneracije i njege kose u salonu',
+    imagePosition: 'object-right',
+  },
+  {
+    id: 'farbanje-i-gloss',
+    number: '05',
+    name: 'Farbanje i gloss toniranje',
+    description:
+      'Bogate, ujednačene nijanse i završni gloss prelivi za dugotrajnu boju, svježinu tona i maksimalno očuvanje dlake.',
+    priceNote: 'Za cijenu i detalje pozovite salon.',
+    image: '/src/assets/images/hero_luxury_hair_1797003343512.jpg',
+    imageAlt: 'Duboka i sjajna nijansa kose nakon farbanja i toniranja',
+    imagePosition: 'object-top',
+  },
+  {
+    id: 'sisanje-i-oblikovanje',
+    number: '06',
+    name: 'Šišanje i oblikovanje',
+    description:
+      'Precizno šišanje i slojevito oblikovanje prilagođeno crtama lica, prirodnoj teksturi i lakoći svakodnevnog održavanja.',
+    priceNote: 'Za cijenu i detalje pozovite salon.',
+    image: '/src/assets/images/service_cut_blowout_1797003344768.jpg',
+    imageAlt: 'Precizno slojevito šišanje i oblikovanje kose',
+    imagePosition: 'object-top',
+  },
+  {
+    id: 'feniranje-i-stilizovanje',
+    number: '07',
+    name: 'Feniranje i stilizovanje',
+    description:
+      'Glamurozni valovi, postojan volumen ili savršeno ravna kosa oblikovana za svakodnevni stil ili večernji izlazak.',
+    priceNote: 'Za cijenu i detalje pozovite salon.',
+    image: '/src/assets/images/hero_white_gold_hair_1797004094581.jpg',
+    imageAlt: 'Luksuzno feniranje i stilizovani valovi u D’Hair Studio BL',
+    imagePosition: 'object-top',
+  },
+  {
+    id: 'svecane-i-bridal-frizure',
+    number: '08',
+    name: 'Svečane i bridal frizure',
+    description:
+      'Bezvremenske niske punđe, romantični talasi i postojane svečane frizure kreirane za vjenčanja, mature i posebne trenutke.',
+    priceNote: 'Za cijenu i detalje pozovite salon.',
+    image: '/src/assets/images/service_bridal_updo_1797003346814.jpg',
+    imageAlt: 'Elegantna svečana punđa za vjenčanja i proslave',
+    imagePosition: 'object-center',
+  },
+];
+
+export const GALLERY_ITEMS = [
+  {
+    id: 'gal-1',
+    title: 'Zlatni valovi i volumen',
+    category: 'Stilizovanje',
+    image: '/src/assets/images/hero_white_gold_hair_1797004094581.jpg',
+    alt: 'Sjajni valovi na toplo nijansiranoj kosi u bijelo-zlatnom studiju',
+    spanClass: 'md:col-span-7 md:row-span-2',
+  },
+  {
+    id: 'gal-2',
+    title: 'Biserni i šampanjac pramenovi',
+    category: 'Balayage i boja',
+    image: '/src/assets/images/service_highlights_blonde_1797004095153.jpg',
+    alt: 'Biserni plavi pramenovi i mekani valovi',
+    spanClass: 'md:col-span-5',
+  },
+  {
+    id: 'gal-3',
+    title: 'Keratinski ogledalski sjaj',
+    category: 'Keratin i njega',
+    image: '/src/assets/images/service_keratin_glass_hair_1797004093532.jpg',
+    alt: 'Izuzetno glatka i sjajna tamna kosa nakon keratinskog tretmana',
+    spanClass: 'md:col-span-5',
+  },
+  {
+    id: 'gal-4',
+    title: 'Medeni balayage preliv',
+    category: 'Balayage i boja',
+    image: '/src/assets/images/service_balayage_color_1797003345595.jpg',
+    alt: 'Dimenzionalni medeni balayage sa mekim prelazima',
+    spanClass: 'md:col-span-4',
+  },
+  {
+    id: 'gal-5',
+    title: 'Svečana niska punđa',
+    category: 'Svečane frizure',
+    image: '/src/assets/images/service_bridal_updo_1797003346814.jpg',
+    alt: 'Sofisticirana svečana punđa za posebne prilike',
+    spanClass: 'md:col-span-4',
+  },
+  {
+    id: 'gal-6',
+    title: 'Slojevito šišanje i feniranje',
+    category: 'Stilizovanje',
+    image: '/src/assets/images/service_cut_blowout_1797003344768.jpg',
+    alt: 'Slojevito ošišana i isfenirana smeđa kosa',
+    spanClass: 'md:col-span-4',
+  },
+  {
+    id: 'gal-7',
+    title: 'Dubinska njega vlasi',
+    category: 'Keratin i njega',
+    image: '/src/assets/images/service_care_ritual_1797003346118.jpg',
+    alt: 'Zdrava i njegovana kosa nakon intenzivnog spa tretmana',
+    spanClass: 'md:col-span-6',
+  },
+  {
+    id: 'gal-8',
+    title: 'Ambijent D’Hair Studio BL',
+    category: 'Stilizovanje',
+    image: '/src/assets/images/about_salon_interior_1797003344480.jpg',
+    alt: 'Enterijer frizerskog salona D’Hair Studio BL u Banjoj Luci',
+    spanClass: 'md:col-span-6',
+  },
+];

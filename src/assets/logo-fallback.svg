@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 72" fill="none">
+  <rect width="220" height="72" rx="4" fill="#FFFFFF" />
+  <rect x="2" y="2" width="216" height="68" rx="3" stroke="#C8A97E" stroke-opacity="0.55" stroke-width="1" />
+  <text
+    x="110"
+    y="35"
+    text-anchor="middle"
+    fill="#141416"
+    font-family="Georgia, serif"
+    font-size="22"
+    letter-spacing="3"
+  >
+    D’HAIR
+  </text>
+  <text
+    x="110"
+    y="54"
+    text-anchor="middle"
+    fill="#9A7848"
+    font-family="Arial, sans-serif"
+    font-size="9.5"
+    letter-spacing="4.5"
+  >
+    STUDIO BL
+  </text>
+</svg>

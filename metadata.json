@@ -1,0 +1,6 @@
+{
+  "name": "D’Hair Studio BL",
+  "description": "D’Hair Studio BL – frizerski salon Dragane Marčete u Banjoj Luci. Otkrijte naše usluge šišanja, feniranja, farbanja i njege kose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
